@@ -150,13 +150,15 @@ def extract(file: Path )-> None :
       column_name_1 = df.columns[0]
       column_name_2 = df.columns[1]
 
+      # pick the folder per sheet so one database sheet does not redirect the rest
+      destination = output_path
       if column_name_1 == "id" or  column_name_2 == "created_by":
-         output_path = output_path_2
+         destination = output_path_2
       if column_name_1 == "Farmer UID" or  column_name_2 == "Decision":
-         output_path = output_path_3
+         destination = output_path_3
          
 
-      path = output_path/name
+      path = destination/name
 
       
       # new added 0ct 8 1152_2
