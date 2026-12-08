@@ -1,6 +1,25 @@
+# Data: never commit farmer data (inputs, intermediates or outputs)
+/data/
+/input/
+/output/
+/outputs/
 *.xlsx
+*.xls
+*.xlsm
+*.csv
+*.~lock*
+~$*
+
+# Notebooks with outputs may contain data
+/notebook/
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
 *.pyc
-*.~lock
-/data
-.venv
-/notebook    
+.venv/
+venv/
+.pytest_cache/
