@@ -87,7 +87,7 @@ def add_woreda(path: Path , new_output_path: Path  )->None:
 
 
     if "Phone Number" in list:
-        data = data.rename(columns= {"Phone Number" ,  "phone_number"} , inplace= True)
+        data = data.rename(columns= {"Phone Number" :  "phone_number"})
     print(data.columns)
 
     data["phone_number"] = data["phone_number"].astype(str)

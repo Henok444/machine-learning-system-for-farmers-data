@@ -14,7 +14,7 @@ DATASETS = {
     "Woreda added":         (base / "data" / "woreda_added", True),
     "Database cleaned":     (base / "data" / "cleaned" / "data_base_files_cleaned", True),
     "Sent files extracted": (base   / "data" / "extracted" / "sent_files", False),
-    "Sent files cleaned":   (base / "data" / "sent_files_cleaned", False),
+    "Sent files cleaned":   (base / "data" / "cleaned" / "sent_files_cleaned", False),
 }
 
 file_pattern = "*.xlsx"
