@@ -170,21 +170,22 @@ def run(files):
     
     return df
 
-print("="*80)
-print("dictionary creator started ")
-print("="*80)
+if __name__ == "__main__":
+    print("="*80)
+    print("dictionary creator started ")
+    print("="*80)
 
 
-BASE =  Path(__file__).resolve().parents[1]
-path = BASE / "data" / "cleaned" / "sent_files_cleaned"
-output_path = BASE / "data" / "dict" / "dict.xlsx"
+    BASE =  Path(__file__).resolve().parents[1]
+    path = BASE / "data" / "cleaned" / "sent_files_cleaned"
+    output_path = BASE / "data" / "dict" / "dict.xlsx"
 
-list_of_files = [f for f in path.glob("*.xlsx")]
+    list_of_files = [f for f in path.glob("*.xlsx")]
 
-dictionary = run(list_of_files)
+    dictionary = run(list_of_files)
 
-print(dictionary)
+    print(dictionary)
 
-print("="*80)
-print("dictionary creator ended ")
-print("="*80)
+    print("="*80)
+    print("dictionary creator ended ")
+    print("="*80)

@@ -74,7 +74,6 @@ files = [f for f in path.glob("*.xlsx")]
 
 out_put_path = BASE / "data" / "cleaned" / "sent_files_precleaned"
 
-paths =files[0]
 
 
 

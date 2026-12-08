@@ -16,8 +16,6 @@ out_put_path = BASE / "data" / "cleaned" / "sent_files_precleaned"
 out_put_path_2 = BASE / "data" / "files_must_be_fixed"
 
 
-paths =files[0]
-
 class findit:
     def __init__(self , header = 0 , starting_col = 0 ):
         self.header = header
@@ -189,7 +187,6 @@ if __name__ == "__main__":
 
     out_put_path = BASE / "data" / "cleaned" / "sent_files_precleaned"
 
-    paths =files[0]
 
 
 
